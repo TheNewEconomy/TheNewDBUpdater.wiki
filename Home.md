@@ -19,7 +19,7 @@
             <groupId>net.tnemc</groupId>
             <artifactId>TNDBU</artifactId>
             <version>0.1.2.0</version>
-            <scope>provided</scope>
+            <scope>compile</scope>
       </dependency>
 </dependencies>
 ```
