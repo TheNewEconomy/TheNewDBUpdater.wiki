@@ -25,7 +25,7 @@
 ```
 
 ## Using The New Database Updater
-Example Table Schema YAML File: https://github.com/TheNewEconomy/TheNewDBUpdater/blob/master/src/net/tnemc/dbupdater/resources/tables.yml
+Example Table Schema YAML File: https://github.com/TheNewEconomy/TheNewDBUpdater/blob/master/src/net/tnemc/dbupdater/resources/tables.yml    
 Example usage:
 ```java
 TableManager manager = new TableManager("MySQL");
