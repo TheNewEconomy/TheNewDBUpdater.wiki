@@ -18,7 +18,7 @@
      <dependency>
             <groupId>net.tnemc</groupId>
             <artifactId>TNDBU</artifactId>
-            <version>0.1.5.0</version>
+            <version>0.1.5.17</version>
             <scope>compile</scope>
       </dependency>
 </dependencies>
